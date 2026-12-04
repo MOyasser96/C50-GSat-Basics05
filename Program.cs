@@ -1,11 +1,12 @@
-﻿using System.Threading.Channels;
+﻿using System.Drawing;
+using System.Threading.Channels;
 
 namespace C50_GSat_Basics05
 {
     public class Program
     {
 
-       
+
 
         //#region Question 1
         //// Question 1: Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
@@ -40,25 +41,42 @@ namespace C50_GSat_Basics05
         //#endregion
 
 
-        #region Question 3
-        // Question 3: Add a public string Title; field to Book. Set it and print it from Main.
+        //#region Question 3
+        //// Question 3: Add a public string Title; field to Book. Set it and print it from Main.
+
+        //class Book
+        //{
+        //    public string Title;
+        //}
+        //static void Main(string[] args)
+        //{
+        //    Book b = new Book();
+        //    b.Title = "The Great Gatsby";
+        //    Console.WriteLine(b.Title);
+        //}
+
+
+        //#endregion
+
+        #region Question 4
+
+        // Question 4: Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
+
+        enum Genre { Fiction, NonFiction, Science }
 
         class Book
         {
-            public string Title;
+            public Genre Genre { get; set; }
         }
+
         static void Main(string[] args)
         {
             Book b = new Book();
-            b.Title = "The Great Gatsby";
-            Console.WriteLine(b.Title);
+            b.Genre = Genre.Science;
+            Console.WriteLine(b.Genre);
         }
 
-
-
-
         #endregion
-
 
 
 
