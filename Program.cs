@@ -1,7 +1,4 @@
-﻿using System.Drawing;
-using System.Threading.Channels;
-
-namespace C50_GSat_Basics05
+﻿namespace C50_GSat_Basics05
 {
     public class Program
     {
@@ -102,17 +99,31 @@ namespace C50_GSat_Basics05
 
         //#endregion
 
-        #region Question 6
+        //#region Question 6
 
-        // Question 6: Given int genreNumber = 1;, cast it into a Genre value and print the result.
+        //// Question 6: Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
+        //enum Genre { Fiction, NonFiction, Science }
+
+        //static void Main(string[] args)
+        //{
+        //    int genreNumber = 1;
+        //    Genre genre = (Genre)genreNumber;
+        //    Console.WriteLine(genre);
+        //}
+
+        //#endregion
+
+        #region Question 7
+
+        // Question 7: Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
         enum Genre { Fiction, NonFiction, Science }
 
         static void Main(string[] args)
         {
-            int genreNumber = 1;
-            Genre genre = (Genre)genreNumber;
-            Console.WriteLine(genre);
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString());
         }
 
         #endregion
