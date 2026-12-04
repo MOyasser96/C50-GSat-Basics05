@@ -1,7 +1,11 @@
-﻿namespace C50_GSat_Basics05
+﻿using System.Threading.Channels;
+
+namespace C50_GSat_Basics05
 {
     public class Program
     {
+
+       
 
         //#region Question 1
         //// Question 1: Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
@@ -20,24 +24,49 @@
         //#endregion
 
 
-        #region Question 2
-        // Question 2: Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?  Why?
+        //#region Question 2
+        //// Question 2: Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?  Why?
+
+        //class Book
+        //{
+        //    internal int copiesInStock = 5;
+        //}
+
+        //static void Main()
+        //{
+        //    Book b = new Book();
+        //    Console.WriteLine(b.copiesInStock);  //Yes, it compiles because the copiesInStock field is internal
+
+        //#endregion
+
+
+        #region Question 3
+        // Question 3: Add a public string Title; field to Book. Set it and print it from Main.
 
         class Book
         {
-            internal int copiesInStock = 5;
+            public string Title;
         }
-
-        static void Main()
+        static void Main(string[] args)
         {
             Book b = new Book();
-            Console.WriteLine(b.copiesInStock);  //Yes, it compiles because the copiesInStock field is internal
+            b.Title = "The Great Gatsby";
+            Console.WriteLine(b.Title);
+        }
+
+
+
 
         #endregion
 
-        }
+
+
+
     }
 }
+
+
+
 
 
 
