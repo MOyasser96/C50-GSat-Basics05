@@ -79,25 +79,40 @@ namespace C50_GSat_Basics05
         //#endregion
 
 
-        #region Question 5
-        // Question 5: Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+        //#region Question 5
+        //// Question 5: Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+
+        //enum Genre { Fiction, NonFiction, Science }
+
+        //class Book
+        //{
+        //    public Genre Genre { get; set; }
+        //}
+
+        //static void Main(string[] args)
+        //{
+        //    Genre fiction = Genre.Fiction;
+        //    Genre nonFiction = Genre.NonFiction;
+        //    Genre science = Genre.Science;
+
+        //    Console.WriteLine((int)fiction);
+        //    Console.WriteLine((int)nonFiction);
+        //    Console.WriteLine((int)science);
+        //}
+
+        //#endregion
+
+        #region Question 6
+
+        // Question 6: Given int genreNumber = 1;, cast it into a Genre value and print the result.
 
         enum Genre { Fiction, NonFiction, Science }
 
-        class Book
-        {
-            public Genre Genre { get; set; }
-        }
-
         static void Main(string[] args)
         {
-            Genre fiction = Genre.Fiction;
-            Genre nonFiction = Genre.NonFiction;
-            Genre science = Genre.Science;
-
-            Console.WriteLine((int)fiction);
-            Console.WriteLine((int)nonFiction);
-            Console.WriteLine((int)science);
+            int genreNumber = 1;
+            Genre genre = (Genre)genreNumber;
+            Console.WriteLine(genre);
         }
 
         #endregion
