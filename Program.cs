@@ -1,4 +1,6 @@
-﻿namespace C50_GSat_Basics05
+﻿using System.Drawing;
+
+namespace C50_GSat_Basics05
 {
     public class Program
     {
@@ -114,16 +116,30 @@
 
         //#endregion
 
-        #region Question 7
+        //#region Question 7
 
-        // Question 7: Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+        //// Question 7: Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+
+        //enum Genre { Fiction, NonFiction, Science }
+
+        //static void Main(string[] args)
+        //{
+        //    Genre genre = Genre.Fiction;
+        //    Console.WriteLine(genre.ToString());
+        //}
+
+        //#endregion
+
+        #region Question 8
+        // Question 8: Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
 
         enum Genre { Fiction, NonFiction, Science }
 
         static void Main(string[] args)
         {
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString());
+            string genreText = "Science";
+            Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(genre);
         }
 
         #endregion
